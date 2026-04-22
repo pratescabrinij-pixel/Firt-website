@@ -1,0 +1,267 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+
+}
+
+.menu {
+    background-color: rgb(0, 30, 255);
+    /* cor de fundo menu */
+    text-align: left;
+    /* coloque os itens á direita */
+    padding: 15px 0;
+    /* espaço interno */
+    width: 100%;
+    /* ocupa toda a largura */
+    left: 0;
+    z-index: 10;
+    /* fica acima do conteúdo */
+}
+
+.menu ul {
+    list-style: none;
+    /*Remove marcadores da lista*/
+    margin: 0;
+    padding: 10px;
+}
+
+.menu li {
+    display: inline;
+    /*Itens lado a lado*/
+    margin: 0 15px;
+    /*Espaço entre os itens*/
+}
+
+.menu a {
+    color: rgb(0, 0, 0);
+    /*cor do texto*/
+    text-decoration: none;
+    /*remove sublinhado*/
+    font-weight: bold;
+}
+
+/*efeito ao passar o mouse*/
+.menu a:hover {
+    text-decoration: underline;
+    color: black;
+    font-size: 22px;
+}
+
+/*----------- SEÇÃO SOBRE ------------*/
+.sobre {
+    background-color: 236, 250, 231;
+    /*Fundo claro para destacar a seção*/
+    padding: 80px 20px;
+    /* Espaçamento interno da seção */
+}
+
+/* Container principal que organiza colunas */
+.container-sobre {
+    display: flex;
+    /* Ativa o Flexbox para alinhar colunas lado a lado */
+    align-items: center;
+    /*Alinha verticalmente no centro */
+    justify-content: center;
+    /*Centraliza horizontalmente */
+    gap: 40px;
+    /*Espaço entre imagem e texto */
+    flex-wrap: wrap;
+    /*Faz os elementos quebrarem linha em telas menores (responsivo) */
+}
+
+/* Coluna do texto */
+.sobre-texto {
+    max-width: 600px;
+    /* Limita largura do texto para melhor leitura */
+}
+
+/* Estilo do título principal da seção */
+.sobre-texto h2 {
+    color: rgb(243, 188, 26);
+    /* Cor rosa do título */
+    margin-bottom: 20px;
+    /* Espaço abaixo do título */
+    font-size: 2em;
+    /* Tamanho maior do texto */
+}
+
+.sobre-texto h3 {
+    color: rgb(247, 188, 26);
+    margin-top: 30px;
+    /* Espaço acima do subtítulo */
+    margin-bottom: 20px;
+    /* Espaço abaixo do subtítulo */
+}
+
+/* Container dos cards de valores */
+.valores {
+    display: flex;
+    /* Flexbox para alinhar os cards */
+    flex-wrap: wrap;
+    /*Quebra de linha em telas menores */
+    gap: 20px;
+    /* Espaço entre os cards */
+}
+
+/* Cada card de valor */
+.valor-card {
+    background-color: rgb(0, 115, 255);
+    /* Fundo claro para destaque */
+    padding: 20px;
+    /* Espaço interno do card */
+    border-radius: 10px;
+    /* Bordas arredondadas */
+    flex: 1 1 200px;
+    /*Responsivo: ocupa espaço e se ajusta */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    /* Sombra leve */
+    color: black;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+
+/* Título do card */
+.valor-card h4 {
+    color: #000000;
+    /* título dos cards */
+    margin-bottom: 10px;
+    /* Espaço abaixo do título */
+}
+
+/* Texto do card */
+.valor p {
+    font-size: 0.95em;
+    /* Tamanho da fonte um pouco menor */
+    line-height: 1.4;
+    /* Espaçamentp entre linhas para melhor leitura */
+}
+
+.hero {
+    position: relative;
+    /*necessario para posicionar o conteudo sobre a imagem*/
+    width: 100%;
+    height: 50vh;
+    /*ocupa toda ou parcialmente a altura da tela*/
+    overflow: hidden;
+    /* evita que a imagem ultrapasse*/
+}
+
+/*imagem do banner*/
+.hero img {
+    width: 100%;
+    /*ocupa toda a largura*/
+    height: 100%;
+    /*ocupta toda a largura*/
+    object-fit: cover;
+    /* corta e ajusta a imagem proporcionalmente*/
+}
+
+/*coluna da imagem*/
+.sobre-imagem img {
+    width: 100%;
+    /*ocupa toda a largura disponivel da coluna*/
+    max-width: 500px;
+    /*limite o tamanho maximo da imagem*/
+    border-radius: 20px;
+    /*bordas arrendondadas*/
+    box-shadow: 0 5px 50px #000000;
+    /*sombra leve*/
+}
+
+.menu-superior {
+    background-color: rgb(0, 30, 255);
+    /* cor de fundo menu */
+    text-align: right;
+    /* coloque os itens á direita */
+    padding: 15px 0;
+    /* espaço interno */
+    width: 100%;
+    /* ocupa toda a largura */
+
+    z-index: 10;
+    /* fica acima do conteúdo */
+    width: 100%;
+    margin-top: 0%;
+    display: flex;
+    /*Itens lado a lado*/
+
+
+}
+
+.icone {
+    margin-right: 50px;
+    display: flex;
+}
+
+.icone img {
+    width: 50px;
+    margin: auto;
+}
+
+footer {
+    background-color: rgb(0, 0, 255);
+    text-align: center;
+    /* coloque os itens á direita */
+    text-decoration: underline;
+    color: black;
+    font-size: 16px;
+}
+
+.fotos-hobbies {
+    background-color: rgb(255, 255, 255);
+    /*Fundo claro para destacar a seção*/
+    padding: 80px 40px;
+    /*Espaçamento internoda sação */
+}
+
+/*Coluna do texto*/
+.fotos-hobbies {
+    max-width: 1500px;
+    /*Limita a largura do texto para melhorar leitura*/
+}
+
+/*Estilo do título principal da sação*/
+.fotos-hobbies img {
+    padding: 30px 350px;
+    /*Espaçamento interno da seção*/
+    width: 500px;
+    width: 100%;
+    /*Ocupa toda largura dispinínel da coluna*/
+    border-radius: 20px;
+    /*bordas arrendondadas*/
+    box-shadow: 0 5px 15px #000000;
+    /*sombra leve*/
+}
+
+.hero-img {
+    width: 100%;
+    /*ocupa toda a largura*/
+    height: 100%;
+    /*ocupta toda a largura*/
+    object-fit: cover;
+    /* corta e ajusta a imagem proporcionalmente*/
+}
+
+.valor-card:hover {
+    border: 2px solid #000000;
+    transform: scale(1.05);
+    transform: translateY(-10px);
+}
+
+.sobre-imagem img:hover {
+    border: 2px solid #ffffff;
+    transform: scale(1.05);
+    transform: translateY(-10px);
+}
+
+.fotos-hobbies img:hover {
+    border: 2px solid #000000;
+    transform: scale(1.05);
+    transform: translateY(-10px);
+}
+.icone :hover { 
+    transform: scale(1.05);
+    transform: translateY(-10px);
+}
