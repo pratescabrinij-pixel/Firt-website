@@ -95,35 +95,33 @@ body {
 }
 
 /* Container dos cards de valores */
-.valores {
+.valores { /*CARDS*/
     display: flex;
-    /* Flexbox para alinhar os cards */
-    flex-wrap: wrap;
+    /* Alinhar os cards */
+    flex-wrap: wrap; /*wrap — quebra para baixo quando necessário*/
     /*Quebra de linha em telas menores */
     gap: 20px;
     /* Espaço entre os cards */
 }
 
 /* Cada card de valor */
-.valor-card {
+.valor-card { /*DENTRO DOS CARDS*/
     background-color: rgb(0, 115, 255);
-    /* Fundo claro para destaque */
+    /* Fundo */
     padding: 20px;
     /* Espaço interno do card */
     border-radius: 10px;
     /* Bordas arredondadas */
-    flex: 1 1 200px;
-    /*Responsivo: ocupa espaço e se ajusta */
+    flex: 1 1 200px; /*ocupa espaço e se ajusta */
     box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
     /* Sombra leve */
     color: black;
     font-size: 18px;
-    border-radius: 10px;
 }
 
 
 /* Título do card */
-.valor-card h4 {
+.valor-card h4 { /*TITULO DENTRO DOS CARDS*/
     color: #000000;
     /* título dos cards */
     margin-bottom: 10px;
@@ -131,14 +129,14 @@ body {
 }
 
 /* Texto do card */
-.valor p {
+.valor p {  /*TEXTO DENTRO DOS CARDS*/
     font-size: 0.95em;
     /* Tamanho da fonte um pouco menor */
     line-height: 1.4;
     /* Espaçamentp entre linhas para melhor leitura */
 }
 
-.hero {
+.hero { /*Banner inicial (Banner inicial = Banner final*/
     position: relative;
     /*necessario para posicionar o conteudo sobre a imagem*/
     width: 100%;
@@ -147,19 +145,14 @@ body {
     overflow: hidden;
     /* evita que a imagem ultrapasse*/
 }
-
-/*imagem do banner*/
-.hero img {
+.hero img { /*imagem do banner (Banner em cima*/
     width: 100%;
-    /*ocupa toda a largura*/
     height: 100%;
-    /*ocupta toda a largura*/
-    object-fit: cover;
-    /* corta e ajusta a imagem proporcionalmente*/
+    object-fit: cover; /* faz a imagem preencher o espaço sem distorcer, cortando as bordas se necessário para manter a proporção original.*/
 }
 
 /*coluna da imagem*/
-.sobre-imagem img {
+.sobre-imagem img { /*Minha foto*/
     width: 100%;
     /*ocupa toda a largura disponivel da coluna*/
     max-width: 500px;
@@ -170,29 +163,25 @@ body {
     /*sombra leve*/
 }
 
-.menu-superior {
+.menu-superior { /*Linha azul no topo do site*/
     background-color: rgb(0, 30, 255);
     /* cor de fundo menu */
     text-align: right;
     /* coloque os itens á direita */
-    padding: 15px 0;
+    padding: 15px 0;/*15 = direita, 0 = esquerda*/
     /* espaço interno */
     width: 100%;
     /* ocupa toda a largura */
 
-    z-index: 10;
-    /* fica acima do conteúdo */
+    z-index: 10; /*Define a importância do conteúdo*/
     width: 100%;
     margin-top: 0%;
-    display: flex;
-    /*Itens lado a lado*/
-
-
+    display: flex;/*Itens lado a lado*/
 }
 
 .icone {
-    margin-right: 50px;
-    display: flex;
+    margin-right: 50px; /*Adiciona um espaçamento entre os ícones*/
+    display: flex; /*Flex: deixa mudar o lugar. Ex: Se tiver lugar em baixo ele põe em baixo senão vai para os lados*/
 }
 
 .icone img {
@@ -200,11 +189,10 @@ body {
     margin: auto;
 }
 
-footer {
+footer { /*Linhazinha no roda pé do site*/
     background-color: rgb(0, 0, 255);
-    text-align: center;
-    /* coloque os itens á direita */
-    text-decoration: underline;
+    text-align: center;/*Centraliza*/
+    /* coloque os itens á centro */ /*riht = direita, left = esquerda, center = centro*/
     color: black;
     font-size: 16px;
 }
@@ -218,11 +206,10 @@ footer {
 
 /*Coluna do texto*/
 .fotos-hobbies {
-    max-width: 1500px;
-    /*Limita a largura do texto para melhorar leitura*/
+    max-width: 1500px; /*Deixa em uma largura boa para ler*/
 }
 
-/*Estilo do título principal da sação*/
+/*Estilo do título principal da seção*/
 .fotos-hobbies img {
     padding: 30px 350px;
     /*Espaçamento interno da seção*/
@@ -235,33 +222,25 @@ footer {
     /*sombra leve*/
 }
 
-.hero-img {
+.hero-img { /*Banner á BAIXO*/
     width: 100%;
-    /*ocupa toda a largura*/
     height: 100%;
-    /*ocupta toda a largura*/
     object-fit: cover;
-    /* corta e ajusta a imagem proporcionalmente*/
 }
-
 .valor-card:hover {
     border: 2px solid #000000;
-    transform: scale(1.05);
     transform: translateY(-10px);
 }
 
-.sobre-imagem img:hover {
-    border: 2px solid #ffffff;
-    transform: scale(1.05);
-    transform: translateY(-10px);
+.sobre-imagem img:hover { /*Minha foto*/
+    border: 2px solid #ffffff;/*Adiciona borda branca sólida de 2 px*/
+    transform: translateY(-10px);/*Move a imagem 10px para cima*/ /*Se fosse + desceria*/ 
 }
 
 .fotos-hobbies img:hover {
-    border: 2px solid #000000;
-    transform: scale(1.05);
-    transform: translateY(-10px);
+    border: 2px solid #000000;/*Borda preta*/
+    transform: translateY(-10px);/*Move pra cima*/
 }
-.icone :hover { 
-    transform: scale(1.05);
-    transform: translateY(-10px);
+.icone:hover { /*ícones acima de tudo. Ex: Localização...*/
+    transform: translateY(-10px);/*Move os icones de cima da tela 10px pra cima*/
 }
